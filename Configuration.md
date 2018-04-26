@@ -2,7 +2,7 @@ SES can be configured via JSON files with the following structure:
 
 ```
 {
-  "serverUrl" : "https:/example.com",
+  "serverUrl" : "https://example.com",
   "authToken" : "SECRET",
   "name"      : "Organization Name",
   "logo"      : "data:image/jpeg;base64,..."
