@@ -1,6 +1,6 @@
 ## Language setting
 
-This extension is internationalized using [chrome's i18n api](https://developer.chrome.com/extensions/i18n). This means that it will attempt to match the locale of the browser. If translations are included for that locale, they will be used. Otherwise the UI will default to English. To change this, set your operating system language and restart the browser.
+This extension is internationalized using [chrome's i18n api](https://developer.chrome.com/extensions/i18n). This means that it will attempt to match the locale of the browser. If translations are included for that locale, they will be used. Otherwise the UI will default to English. To change the language, set your operating system language and restart the browser.
 
 ## Translations
 
