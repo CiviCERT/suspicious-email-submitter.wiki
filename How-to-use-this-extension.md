@@ -1,5 +1,3 @@
-# How to use this extension
-
 * Install from the chrome webstore or firefox add-on site
 * Drop a configuration file in the settings page
 * While viewing a suspicious email, click the button in your browser actions.
